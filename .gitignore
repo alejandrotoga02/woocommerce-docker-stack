@@ -1,0 +1,51 @@
+########################################
+# Ignore everything inside web
+########################################
+
+web/*
+
+# Allow wp-content folder structure
+!web/wp-content/
+
+# Ignore everything inside wp-content
+web/wp-content/*
+
+# Keep only .gitkeep files
+!web/wp-content/**/.gitkeep
+
+########################################
+# WordPress root files (if ever generated)
+########################################
+
+wp-config.php
+web/wp-config.php
+
+########################################
+# Docker & environment
+########################################
+
+.env
+db_data/
+*.sql
+
+########################################
+# Logs
+########################################
+
+*.log
+
+########################################
+# OS files
+########################################
+
+.DS_Store
+Thumbs.db
+
+########################################
+# Dependencies
+########################################
+
+vendor/
+node_modules/
+dist/
+build/
